@@ -4,14 +4,28 @@
 	"mounts": [
 		"source=${localWorkspaceFolderBasename}-node_modules,target=${containerWorkspaceFolder}/node_modules,type=volume"
 	],
+	"remoteEnv": {
+		"CLAUDE_CODE_OAUTH_TOKEN": "${localEnv:CLAUDE_CODE_OAUTH_TOKEN}",
+		"GH_TOKEN": "${localEnv:GH_TOKEN}"
+	},
 	"postCreateCommand": "sh .devcontainer/postCreate.sh",
 	"customizations": {
 		"vscode": {
 			"extensions": [
 				"antfu.slidev",
+				"anthropic.claude-code",
 				"github.vscode-pull-request-github",
 				"robothy.slidev-copilot"
 			]
+		}
+	},
+	"features": {
+		"ghcr.io/devcontainers/features/github-cli:1": {
+			"installDirectlyFromGitHubRelease": true,
+			"version": "latest"
+		},
+		"ghcr.io/devcontainers-extra/features/claude-code:2": {
+			"version": "latest"
 		}
 	}
 }
