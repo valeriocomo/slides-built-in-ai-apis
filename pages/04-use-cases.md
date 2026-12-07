@@ -148,9 +148,9 @@ layout: two-cols
 
 - Features
 
-    - Summarizer
+    - Chat
 
-    - Chat (work in progress)
+    - Summarizer
 
 
 https://bit.ly/distila    
