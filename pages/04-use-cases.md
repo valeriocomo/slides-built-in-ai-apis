@@ -13,6 +13,7 @@ transition: slide-up
 
 ---
 layout: section
+audienceHidden: stable-apis-demo
 ---
 
 # Editoria
@@ -20,10 +21,12 @@ layout: section
 ---
 layout: image
 image: "/images/uc-summarize.gif"
+audienceHidden: stable-apis-demo
 ---
 
 ---
 layout: default
+audienceHidden: stable-apis-demo
 ---
 
 # Editoria
@@ -37,10 +40,12 @@ layout: default
 ---
 layout: image
 image: "/images/uc-summarize-terra.gif"
+audienceHidden: stable-apis-demo
 ---
 
 ---
 layout: default
+audienceHidden: stable-apis-demo
 ---
 
 # Editoria
@@ -53,6 +58,7 @@ layout: default
 
 ---
 layout: section
+audienceHidden: stable-apis-demo
 ---
 
 # Recensioni
@@ -60,10 +66,12 @@ layout: section
 ---
 layout: image
 image: "/images/uc-summarize-reviews.gif"
+audienceHidden: stable-apis-demo
 ---
 
 ---
 layout: two-cols-header
+audienceHidden: stable-apis-demo
 ---
 
 # Recensioni
@@ -95,7 +103,7 @@ const reviewSummary = await summarizer.summarize(reviews, {
 
 ---
 layout: default
-audienceHidden: prompt-api
+audienceHidden: [prompt-api, stable-apis-demo]
 ---
 
 # Altri casi d'uso
@@ -140,9 +148,9 @@ layout: two-cols
 
 - Features
 
-    - Summarizer
+    - Chat
 
-    - Chat (work in progress)
+    - Summarizer
 
 
 https://bit.ly/distila    
