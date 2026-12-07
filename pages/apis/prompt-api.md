@@ -788,7 +788,7 @@ async function compact() {
 
 ---
 layout: center
-audienceAllowed: prompt-api
+audienceAllowed: [prompt-api, stable-apis-demo]
 ---
 
 # DEMO 

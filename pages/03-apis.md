@@ -156,5 +156,5 @@ src: ./apis/prompt-api.md
 
 ---
 src: ./apis/proofreader-api.md
-audienceHidden: prompt-api
+audienceHidden: [prompt-api, stable-apis-demo]
 ---
