@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Questo repo è stato spostato in [valeriocomo/slides](https://github.com/valeriocomo/slides/tree/main/decks/built-in-AI-APIs).**
+> Le slide sono online su https://valeriocomo.github.io/slides/built-in-AI-APIs/
+
 # Slides Built-in APIs
 
 ## CONTRIBUTING
